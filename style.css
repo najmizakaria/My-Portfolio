@@ -1,0 +1,30 @@
+/* Basic spacing only. Add your own design here when you are ready. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  padding: 0.75rem 0;
+}
+
+a {
+  color: inherit;
+}
+
+section {
+  margin-block: 2rem;
+}
