@@ -3,58 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Portfolio</title>
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Muhammad Najmi, a software engineering student at GMI building web, mobile, and desktop applications. Explore projects and internship availability for January–May 2027.">
+  <meta property="og:title" content="Muhammad Najmi | Software Engineering Portfolio">
+  <meta property="og:description" content="Learning by building. Web, mobile, and desktop projects by Muhammad Najmi.">
+  <meta property="og:type" content="website">
+  <title>Muhammad Najmi | Software Engineering Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+    <symbol id="flower" viewBox="0 0 100 120"><path d="M50 62v54M50 100c-22 0-29-13-29-22 20-2 29 10 29 22m0-15c22 0 29-13 29-22-20-2-29 10-29 22" fill="none" stroke="currentColor" stroke-width="4"/><g fill="currentColor"><ellipse cx="50" cy="29" rx="13" ry="24"/><ellipse cx="50" cy="29" rx="13" ry="24" transform="rotate(72 50 44)"/><ellipse cx="50" cy="29" rx="13" ry="24" transform="rotate(144 50 44)"/><ellipse cx="50" cy="29" rx="13" ry="24" transform="rotate(216 50 44)"/><ellipse cx="50" cy="29" rx="13" ry="24" transform="rotate(288 50 44)"/></g><circle cx="50" cy="44" r="10" fill="#f5d788"/></symbol>
+  </svg>
+
+  <header class="site-header page-width">
+    <a class="wordmark" href="#home" aria-label="Najmi, home">najmi<span aria-hidden="true">*</span></a>
     <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#projects">Work <span class="nav-count">03</span></a>
       <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
     </nav>
+    <a class="header-contact" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
   </header>
 
-  <main id="main">
-    <section id="home">
-      <h1>MUHAMMAD NAJMI</h1>
-      <p>Diploma in Software Engineering</p>
+  <main id="main" tabindex="-1">
+    <section class="hero page-width" id="home" aria-labelledby="hero-title">
+      <div class="hero-eyebrow"><span>SOFTWARE ENGINEERING STUDENT</span><span>KAJANG, MALAYSIA <span class="tiny-star" aria-hidden="true">✳</span></span></div>
+      <h1 id="hero-title">HI, I’M NAJMI<span class="title-dot">.</span></h1>
+      <div class="hero-stage">
+        <div class="hero-intro">
+          <span class="eyebrow muted">A LITTLE CURIOSITY. A LOT OF BUILDING.</span>
+          <p>Turning ideas into<br>things that <em>work.</em></p>
+          <p class="hero-description">I build web and mobile applications, connect the dots, and learn something new with every project.</p>
+          <a class="button button-light" href="#projects">Explore my work <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        </div>
+        <div class="portrait-scene">
+          <div class="portrait-orbit" aria-hidden="true"></div>
+          <div class="portrait-card" id="portrait-card">
+            <span class="portrait-label">THE PERSON BEHIND THE CODE</span>
+            <img src="assets/najmi-portrait.png" alt="Muhammad Najmi wearing a black suit and burgundy tie" width="1000" height="1000" fetchpriority="high">
+            <span class="portrait-caption">MUHAMMAD NAJMI BIN ZAKARIA <span>01 / 01</span></span>
+          </div>
+          <div class="portrait-sticker" aria-hidden="true"><svg class="icon"><use href="#code"/></svg></div>
+        </div>
+        <div class="hero-aside">
+          <div class="availability"><span class="status-dot"></span> SEEKING AN INTERNSHIP</div>
+          <p class="internship-dates">11 JAN — 14 MAY<br><strong>2027</strong></p>
+          <span class="muted small">18 weeks of learning, building,<br>and contributing.</span>
+          <a class="text-link resume-link" href="assets/MuhammadNajmi_Resume.pdf" download>Download résumé <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>WEB. MOBILE. A LITTLE BIT OF EVERYTHING.</span><a href="#projects">SCROLL TO EXPLORE <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a><span>PORTFOLIO / 2026</span></div>
     </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>[Write a little about yourself, your interests, and your goals.]</p>
+    <div class="tech-strip" aria-label="Technologies I work with">
+      <div class="tech-track"><span>FLUTTER</span><span class="strip-star" aria-hidden="true">✳</span><span>LARAVEL</span><span class="strip-star" aria-hidden="true">✳</span><span>FIREBASE</span><span class="strip-star" aria-hidden="true">✳</span><span>MYSQL</span><span class="strip-star" aria-hidden="true">✳</span><span>PYTHON</span><span class="strip-star" aria-hidden="true">✳</span><span>GIT & GITHUB</span></div>
+    </div>
+
+    <section class="projects section-space page-width" id="projects" aria-labelledby="projects-title">
+      <div class="section-top reveal"><span class="eyebrow"><span class="section-dot"></span> SELECTED WORK</span><span class="eyebrow muted">2026 — PRESENT</span></div>
+      <div class="section-heading reveal"><h2 id="projects-title">BUILT TO<br><span class="muted">SOLVE SOMETHING.</span></h2><p>A few projects where curiosity<br>became working software.</p></div>
+      <div class="project-list">
+        <article class="project-card bloom-project" aria-labelledby="bloom-title">
+          <div class="project-copy"><div class="project-meta"><span>01 / MOBILE APPLICATION</span><span class="project-status">IN DEVELOPMENT</span></div><h3 id="bloom-title">Bloom &<br>Bunch KL<span aria-hidden="true">↗</span></h3><p>From a custom bouquet to the doorstep. A floral ordering and delivery app connecting customers, florists, delivery riders, and administrators.</p><ul class="tags" aria-label="Project technologies"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>Google Maps</li></ul><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="project-details">My final year project, started in 2026. I’m developing bouquet customization, Firestore-based order management, delivery scheduling, and status updates across four user roles.</div></details></div>
+          <div class="project-visual bloom-visual"><span class="visual-note">INTERFACE CONCEPT · NOT A SCREENSHOT</span><div class="bloom-word" aria-hidden="true">a little<br><em>in bloom.</em></div><div class="phone" aria-hidden="true"><div class="phone-camera"></div><div class="phone-content"><div class="phone-brand">bloom & bunch <span>✳</span></div><span class="mock-eyebrow">SOMETHING BEAUTIFUL, JUST FOR YOU</span><div class="mock-heading">Make their<br>day bloom.</div><div class="bouquet"><svg class="flower flower-one"><use href="#flower"/></svg><svg class="flower flower-two"><use href="#flower"/></svg><svg class="flower flower-three"><use href="#flower"/></svg></div><div class="phone-product"><span>The everyday bouquet<small>Made with a little love.</small></span><span>↗</span></div><div class="mock-button">Create your bouquet <span>+</span></div><div class="phone-tabs"><span>Home</span><span>Explore</span><span>Orders</span><span>Profile</span></div></div></div><span class="visual-index" aria-hidden="true">BB / 01</span></div>
+        </article>
+
+        <article class="project-card recipe-project" aria-labelledby="recipe-title">
+          <div class="project-copy"><div class="project-meta"><span>02 / WEB APPLICATION</span><span>2026</span></div><h3 id="recipe-title">A place for<br>every recipe<span aria-hidden="true">↗</span></h3><p>A recipe book management website that keeps recipes organized, searchable, and easy to come back to.</p><ul class="tags" aria-label="Project technologies"><li>HTML</li><li>PHP</li><li>MySQL</li></ul><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="project-details">Built a database-backed recipe library with create, read, update, and delete functions, search, and categories. This project put fundamental web development and relational database concepts into practice.</div></details></div>
+          <div class="project-visual recipe-visual"><span class="visual-note">INTERFACE CONCEPT · NOT A SCREENSHOT</span><div class="browser-mock" aria-hidden="true"><div class="browser-bar"><span>● ● ●</span><span>recipe book / your collection</span><span>+</span></div><div class="recipe-content"><div class="recipe-nav"><strong>recipe book<span>®</span></strong><span>Collection &nbsp; + Add recipe</span></div><span class="mock-eyebrow">GOOD FOOD. KEPT CLOSE.</span><div class="mock-heading">Your next<br><em>favourite.</em></div><div class="mock-search">⌕ &nbsp; Find a recipe...<span>↵</span></div><div class="recipe-tiles"><div><div class="food-illustration pasta"><i></i><i></i><i></i></div><strong>Something comforting</strong><small>PASTA / YOUR COLLECTION</small></div><div><div class="food-illustration salad"><i></i><i></i><i></i></div><strong>Fresh & simple</strong><small>SALAD / YOUR COLLECTION</small></div></div></div></div><span class="visual-index" aria-hidden="true">RB / 02</span></div>
+        </article>
+
+        <article class="project-card diary-project" aria-labelledby="diary-title">
+          <div class="project-copy"><div class="project-meta"><span>03 / DESKTOP APPLICATION</span><span>2026</span></div><h3 id="diary-title">Small entries.<br>Clearer finances<span aria-hidden="true">↗</span></h3><p>Meet DuitDiary: a personal expense tracker for recording income, managing expenses, and keeping everyday transactions in order.</p><ul class="tags" aria-label="Project technologies"><li>Python</li><li>SQLite</li><li>Tkinter</li></ul><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="project-details">Developed a desktop GUI with transaction creation, editing, deletion, and search. SQLite stores records by category and date, with input validation to help prevent invalid entries.</div></details></div>
+          <div class="project-visual diary-visual"><span class="visual-note">INTERFACE CONCEPT · SAMPLE DATA</span><div class="diary-window" aria-hidden="true"><div class="diary-sidebar"><strong>d<span>.</span></strong><span class="selected">◫</span><span>↔</span><span>▤</span><span>⚙</span></div><div class="diary-content"><div class="diary-header"><strong>DuitDiary</strong><span>Personal overview ↗</span></div><div class="mock-heading">A little more<br>peace of mind.</div><div class="balance-card"><span>YOUR BALANCE</span><strong>RM 1,240<span>.00</span></strong><div><span>↙ Income <b>RM 2,000</b></span><span>↗ Expenses <b>RM 760</b></span></div></div><div class="transaction-heading">Recent transactions <span>View all ↗</span></div><div class="transaction"><span class="transaction-icon">↗</span><span>Groceries<small>Food & essentials</small></span><b>− RM 85.00</b></div><div class="transaction"><span class="transaction-icon income">↙</span><span>Monthly allowance<small>Income</small></span><b>+ RM 500.00</b></div></div></div><span class="visual-index" aria-hidden="true">DD / 03</span></div>
+        </article>
+      </div>
+      <a class="text-link github-link" href="https://github.com/najmizakaria" target="_blank" rel="noopener noreferrer">More from my GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <!-- Copy this article to add another project. -->
-      <article>
-        <h3>[Project title]</h3>
-        <p>[Describe your project, what you did, and what you learned.]</p>
-      </article>
+    <section class="about section-space page-width" id="about" aria-labelledby="about-title">
+      <div class="section-top reveal"><span class="eyebrow"><span class="section-dot"></span> A BIT ABOUT ME</span><svg class="about-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0 58 32 85 15 68 42 100 50 68 58 85 85 58 68 50 100 42 68 15 85 32 58 0 50 32 42 15 15 42 32Z" fill="currentColor"/></svg></div>
+      <div class="about-grid reveal"><h2 id="about-title">CURIOUS MIND.<br><span class="muted">HANDS-ON<br>APPROACH.</span></h2><div class="about-copy"><p>I’m Najmi, a Diploma in Software Engineering student at the <span>German-Malaysian Institute.</span> I like figuring out how things work, then building something useful with what I learn.</p><p>My projects take me from Flutter apps to PHP websites and Python desktop tools. Along the way, I work with databases, debug the unexpected, and turn requirements into working features.</p><a class="text-link" href="#contact">Let’s build and learn together <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a></div></div>
+      <div class="about-facts reveal"><div><strong>3.81</strong><span>CURRENT CGPA</span></div><div><strong>2027</strong><span>EXPECTED GRADUATION</span></div><div><strong>Web + mobile</strong><span>WHERE I LOVE TO BUILD</span></div></div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul>
-        <li>[Skill one]</li>
-        <li>[Skill two]</li>
-        <li>[Skill three]</li>
-      </ul>
+    <section class="skills light-section section-space" id="skills" aria-labelledby="skills-title"><div class="page-width">
+      <div class="section-top reveal"><span class="eyebrow"><span class="section-dot"></span> MY TOOLKIT</span><span class="eyebrow">ALWAYS A WORK IN PROGRESS</span></div>
+      <div class="section-heading reveal"><h2 id="skills-title">WHAT I BRING<br>TO THE BUILD.</h2><p>The tools and fundamentals<br>I’m putting into practice.</p></div>
+      <div class="skill-row reveal"><span class="skill-number">01</span><h3>Web development</h3><div><p>Building websites with clear interfaces and database-backed functionality.</p><span>HTML · CSS · JavaScript · PHP · Laravel</span></div><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></div>
+      <div class="skill-row reveal"><span class="skill-number">02</span><h3>Mobile applications</h3><div><p>Connecting application screens, user roles, and real-time data.</p><span>Flutter · Dart · Firebase</span></div><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></div>
+      <div class="skill-row reveal"><span class="skill-number">03</span><h3>Code & data</h3><div><p>Applying programming fundamentals, OOP, and structured data storage.</p><span>Python · Java · C · MySQL · SQLite</span></div><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></div>
+      <div class="skill-row reveal"><span class="skill-number">04</span><h3>Test & collaborate</h3><div><p>Debugging, understanding requirements, testing software, and keeping work versioned.</p><span>Git · GitHub · Figma · Software testing · UAT</span></div><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></div>
+    </div></section>
+
+    <section class="education section-space page-width" aria-labelledby="education-title">
+      <div class="section-top reveal"><span class="eyebrow"><span class="section-dot"></span> THE JOURNEY SO FAR</span><span class="eyebrow muted">LEARNING NEVER STOPS</span></div>
+      <div class="education-grid"><div class="reveal"><h2 id="education-title">SOLID ROOTS.<br><span class="muted">ROOM TO GROW.</span></h2><p class="education-intro">A foundation in software engineering,<br>and a habit of staying curious.</p><a class="text-link" href="assets/MuhammadNajmi_Resume.pdf" download>Get the full résumé <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a></div><div class="journey-list reveal"><article><span class="eyebrow muted">JUL 2024 — JUL 2027 · EXPECTED</span><h3>German-Malaysian Institute</h3><p>Diploma in Software Engineering</p><span class="journey-badge">CGPA 3.81</span></article><article><span class="eyebrow muted">SEMESTERS 3 & 4 · 2025–2026</span><h3>Academic Excellence Award</h3><p>German-Malaysian Institute</p></article><article><span class="eyebrow muted">SELECTED CERTIFICATIONS & TRAINING</span><h3>Learning beyond the classroom</h3><p>Cisco CCNA: Introduction to Networks · Cisco IT Essentials · AWS AI and Cloud Skills Day · ASEAN Data Science Explorers — SAP Analytics Cloud</p></article><article><span class="eyebrow muted">OUTSIDE THE CODE</span><h3>A little perspective</h3><p>Community service volunteer at Zoo Negara Malaysia and a GMI Recreation Club hiking participant, 2025.</p></article></div></div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: [Your email address]</p>
-    </section>
+    <section class="contact light-section section-space" id="contact" aria-labelledby="contact-title"><div class="page-width">
+      <div class="section-top reveal"><span class="eyebrow"><span class="section-dot"></span> YOUR NEXT INTERN?</span><span class="eyebrow">LET’S FIND OUT.</span></div>
+      <div class="contact-heading reveal"><h2 id="contact-title">LET’S BUILD<br>SOMETHING <em>GOOD.</em></h2><a class="contact-arrow" href="mailto:najmizakaria123@gmail.com" aria-label="Email Najmi"><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a></div>
+      <div class="contact-bottom reveal"><div><p>Looking for a curious developer on your team?</p><p class="contact-note">Available for an 18-week internship · 11 Jan–14 May 2027</p><a class="email-link" href="mailto:najmizakaria123@gmail.com">najmizakaria123@gmail.com</a></div><div class="social-links"><a href="https://github.com/najmizakaria" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a><a href="https://www.linkedin.com/in/najmizakaria-my/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a><a href="assets/MuhammadNajmi_Resume.pdf" download>Résumé <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a></div></div>
+    </div></section>
   </main>
-
-  <footer>
-    <p>[Your Name] — Portfolio</p>
-  </footer>
+  <footer class="site-footer page-width"><a class="wordmark" href="#home" aria-label="Najmi, home">najmi<span aria-hidden="true">*</span></a><span>© <span id="year">2026</span> Muhammad Najmi. Built with curiosity.</span><a href="#home">BACK TO TOP <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a></footer>
 </body>
 </html>
