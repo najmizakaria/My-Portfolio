@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Muhammad Najmi's Diploma in Software Engineering journey at German-Malaysian Institute (GMI).">
+  <meta name="description" content="Muhammad Najmi's Diploma in Software Engineering study journey, GPA progress, and course list at German-Malaysian Institute (GMI).">
   <title>GMI | Muhammad Najmi</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">najmi</a>
+      <a class="brand" href="index.html">najmizakaria</a>
       <nav aria-label="Main navigation">
         <a href="index.html">← Portfolio</a>
         <a href="index.html#projects">Work</a>
@@ -21,26 +22,272 @@
   </header>
 
   <main class="container">
-    <section class="hero two-col">
+    <section class="hero gmi-hero two-col">
       <div>
         <p class="eyebrow">German-Malaysian Institute · Kajang, Selangor</p>
-        <h1>GMI</h1>
+        <h1>GMI Study Journey</h1>
         <p class="lead">Diploma in Software Engineering · Jul 2024 – Jul 2027 (Expected)</p>
         <div class="actions">
           <a class="btn btn-secondary" href="index.html">← Back to portfolio</a>
           <a class="btn btn-primary" href="assets/MuhammadNajmi_Resume.pdf" download>Download resume</a>
         </div>
       </div>
-      <ul class="facts">
-        <li class="fact">
-          <strong>3.81</strong>
-          <span>Current CGPA</span>
-        </li>
-        <li class="fact">
-          <strong>28 / 72</strong>
-          <span>Courses / Credit hours (Sem 4)</span>
-        </li>
-      </ul>
+      <div class="gmi-hero-side">
+        <img class="gmi-page-logo" src="assets/gmi-logo.png" alt="German-Malaysian Institute logo">
+        <ul class="facts compact-facts">
+          <li class="fact">
+            <strong>3.81</strong>
+            <span>Current CGPA</span>
+          </li>
+          <li class="fact">
+            <strong>28 / 34</strong>
+            <span>Courses completed</span>
+          </li>
+          <li class="fact">
+            <strong>72 / 95</strong>
+            <span>Credit hours</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Results &amp; Course List</h2>
+        <p class="section-sub">Drag left for photo ←</p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Semester 1 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 1</h3>
+                  <p class="sem-term">July 2024</p>
+                </div>
+                <span class="status-badge done">Completed · 18 credits</span>
+              </div>
+              <div class="gpa-strip">
+                <span>GPA <strong>3.74</strong></span>
+                <span>CGPA <strong>3.74</strong></span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">SDT 2113</span><span class="cname">Basic of Software Engineering</span><span class="grade">A-</span><span class="cr">3</span></li>
+                <li><span class="code">MAP 2223</span><span class="cname">Discrete Mathematics</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">CIT 0612</span><span class="cname">Computer Ethics &amp; Values</span><span class="grade">B+</span><span class="cr">2</span></li>
+                <li><span class="code">MPU 2222</span><span class="cname">Effective Communication Skills</span><span class="grade">A-</span><span class="cr">2</span></li>
+                <li><span class="code">CIT 0623</span><span class="cname">Operating Systems</span><span class="grade">A-</span><span class="cr">3</span></li>
+                <li><span class="code">GEL 2312</span><span class="cname">German Language 1</span><span class="grade">A-</span><span class="cr">2</span></li>
+                <li><span class="code">CIT 0653</span><span class="cname">IT Essentials</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem1.jpg" alt="Semester 1 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 1 Photo</strong>
+                  <span>Add <code>assets/sem1.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Semester 2 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 2</h3>
+                  <p class="sem-term">January 2025</p>
+                </div>
+                <span class="status-badge done">Completed · 18 credits</span>
+              </div>
+              <div class="gpa-strip">
+                <span>GPA <strong>3.65</strong></span>
+                <span>CGPA <strong>3.70</strong></span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">STT 2213</span><span class="cname">Basic of Software Testing</span><span class="grade">B+</span><span class="cr">3</span></li>
+                <li><span class="code">MAP 2233</span><span class="cname">Calculus &amp; Algebra</span><span class="grade">A-</span><span class="cr">3</span></li>
+                <li><span class="code">NTC 1123</span><span class="cname">Networking Fundamentals</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">ESP 2062</span><span class="cname">English for Professional Purposes 1</span><span class="grade">A-</span><span class="cr">2</span></li>
+                <li><span class="code">SDT 2123</span><span class="cname">Software Modelling &amp; Requirements Engineering</span><span class="grade">B+</span><span class="cr">3</span></li>
+                <li><span class="code">GEL 2322</span><span class="cname">German Language 2</span><span class="grade">A-</span><span class="cr">2</span></li>
+                <li><span class="code">SPG 0542</span><span class="cname">Basic of Programming</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem2.jpg" alt="Semester 2 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 2 Photo</strong>
+                  <span>Add <code>assets/sem2.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Semester 3 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 3</h3>
+                  <p class="sem-term">July 2025</p>
+                </div>
+                <span class="status-badge done">Completed · 18 credits</span>
+              </div>
+              <div class="gpa-strip perfect">
+                <span>GPA <strong>4.00</strong></span>
+                <span>CGPA <strong>3.80</strong></span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">CIT 0573</span><span class="cname">Database Management System</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">ESP 2072</span><span class="cname">English for Professional Purposes 2</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+                <li><span class="code">MPU 2183</span><span class="cname">Penghayatan Etika Dan Peradaban</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">CIT 0663</span><span class="cname">Data Structure &amp; Algorithm</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">MPU 2422</span><span class="cname">Community Service</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+                <li><span class="code">SPG 0453</span><span class="cname">Secured Object Oriented Programming</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">MPU 2342</span><span class="cname">Kursus Integriti dan Antirasuah</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem3.jpg" alt="Semester 3 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 3 Photo</strong>
+                  <span>Add <code>assets/sem3.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Semester 4 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 4</h3>
+                  <p class="sem-term">January 2026</p>
+                </div>
+                <span class="status-badge done">Completed · 18 credits</span>
+              </div>
+              <div class="gpa-strip">
+                <span>GPA <strong>3.83</strong></span>
+                <span>CGPA <strong>3.81</strong></span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">CRM 1953</span><span class="cname">Human Computer Interaction</span><span class="grade">A-</span><span class="cr">3</span></li>
+                <li><span class="code">STT 2273</span><span class="cname">Test Automation &amp; Configuration</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">IEP 0722SET</span><span class="cname">SET Project Proposal</span><span class="grade">B</span><span class="cr">2</span></li>
+                <li><span class="code">IMT 2442</span><span class="cname">Digital Entrepreneurship</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+                <li><span class="code">CBS 2332</span><span class="cname">IT Project Management</span><span class="grade grade-a">A</span><span class="cr">2</span></li>
+                <li><span class="code">SDT 2133</span><span class="cname">IoT Application &amp; Software</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+                <li><span class="code">SPG 0473</span><span class="cname">Web Programming</span><span class="grade grade-a">A</span><span class="cr">3</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem4.jpg" alt="Semester 4 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 4 Photo</strong>
+                  <span>Add <code>assets/sem4.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Semester 5 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 5</h3>
+                  <p class="sem-term">July 2026</p>
+                </div>
+                <span class="status-badge current">Current · 15 credits</span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">IEP 0734SET</span><span class="cname">SET Final Project</span><span class="grade muted-dash">—</span><span class="cr">4</span></li>
+                <li><span class="code">SPG 0553</span><span class="cname">Advanced Web Programming</span><span class="grade muted-dash">—</span><span class="cr">3</span></li>
+                <li><span class="code">SPG 0562</span><span class="cname">Android Programming</span><span class="grade muted-dash">—</span><span class="cr">2</span></li>
+                <li><span class="code">STT 2283</span><span class="cname">Quality Assurance &amp; Control</span><span class="grade muted-dash">—</span><span class="cr">3</span></li>
+                <li><span class="code">SDT 2143</span><span class="cname">Artificial Intelligence in Modern Computing</span><span class="grade muted-dash">—</span><span class="cr">3</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem5.jpg" alt="Semester 5 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 5 Photo</strong>
+                  <span>Add <code>assets/sem5.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+
+        <!-- Semester 6 -->
+        <article class="card semester-card">
+          <div class="semester-track">
+            <div class="semester-slide">
+              <div class="semester-head">
+                <div>
+                  <h3>Semester 6</h3>
+                  <p class="sem-term">Industrial Training</p>
+                </div>
+                <span class="status-badge upcoming">Upcoming · 8 credits</span>
+              </div>
+              <ul class="course-list">
+                <li><span class="code">ITG 1218</span><span class="cname">Industrial Training CID</span><span class="grade muted-dash">—</span><span class="cr">8</span></li>
+              </ul>
+            </div>
+            <div class="semester-slide semester-photo-slide">
+              <div class="photo-frame">
+                <img src="assets/sem6.jpg" alt="Semester 6 photo" draggable="false" onerror="this.parentElement.classList.add('is-empty')">
+                <div class="photo-placeholder">
+                  <strong>Semester 6 Photo</strong>
+                  <span>Add <code>assets/sem6.jpg</code></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="section">
@@ -62,21 +309,6 @@
           <p>Participated in GMI Recreation Club hiking activities alongside studies.</p>
         </article>
       </div>
-    </section>
-
-    <section class="section">
-      <h2>Relevant Coursework</h2>
-      <ul class="tags">
-        <li>Database Management Systems</li>
-        <li>Software Testing</li>
-        <li>Web Programming</li>
-        <li>Data Structures and Algorithms</li>
-        <li>Requirements Engineering</li>
-        <li>Test Automation</li>
-        <li>Networking Fundamentals</li>
-        <li>Human-Computer Interaction</li>
-        <li>IT Project Management</li>
-      </ul>
     </section>
   </main>
 
