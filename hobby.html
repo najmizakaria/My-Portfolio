@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammad Najmi's Hobby page featuring live Steam game prices, best discounts, and free games from Steam and Epic Games.">
+  <title>Hobby &amp; Game Deals | Muhammad Najmi</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="data/deals.js" defer></script>
+  <script src="hobby.js" defer></script>
+</head>
+<body class="hobby-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">najmizakaria</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">← Portfolio</a>
+        <a href="gmi.html">GMI</a>
+        <a href="index.html#projects">Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container hobby-main">
+    <!-- Compact top utility + search strip (inspired by gg.deals, original portfolio theme) -->
+    <section class="gg-topbar" aria-label="Game deals header and search">
+      <div class="gg-title-row">
+        <div>
+          <p class="eyebrow">Hobby · Steam &amp; Epic Games</p>
+          <h1>Game Deals Today</h1>
+        </div>
+        <div class="gg-meta-pills">
+          <span class="gg-meta-pill" id="meta-region">Region: MY (MYR)</span>
+          <span class="gg-meta-pill" id="meta-updated">Updated: —</span>
+        </div>
+      </div>
+
+      <div class="gg-search-row">
+        <div class="gg-search-wrap">
+          <svg class="gg-search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.3-4.3"></path>
+          </svg>
+          <input id="deals-search" class="gg-search-input" type="search" placeholder="What game are you searching for?" aria-label="Search games">
+        </div>
+        <select id="deals-sort" class="gg-sort-select" aria-label="Sort filtered games">
+          <option value="default">Sort: Featured</option>
+          <option value="discount">Biggest discount</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </div>
+
+      <!-- Radio-style filter pills -->
+      <div class="gg-pill-strip" role="tablist" aria-label="Filter games by store or deal type">
+        <button class="gg-pill active" type="button" data-filter="all" role="tab" aria-selected="true">
+          <span class="gg-radio" aria-hidden="true"></span>
+          <span>All games</span>
+        </button>
+        <button class="gg-pill" type="button" data-filter="steam" role="tab" aria-selected="false">
+          <span class="gg-radio" aria-hidden="true"></span>
+          <span>Steam</span>
+        </button>
+        <button class="gg-pill" type="button" data-filter="epic" role="tab" aria-selected="false">
+          <span class="gg-radio" aria-hidden="true"></span>
+          <span>Epic Free</span>
+        </button>
+        <button class="gg-pill" type="button" data-filter="sale" role="tab" aria-selected="false">
+          <span class="gg-radio" aria-hidden="true"></span>
+          <span>On Sale</span>
+        </button>
+        <button class="gg-pill" type="button" data-filter="budget" role="tab" aria-selected="false">
+          <span class="gg-radio" aria-hidden="true"></span>
+          <span id="budget-tab-label">Under RM50</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="source-notice" class="hobby-notice" hidden></div>
+
+    <!-- Live search / active filter results -->
+    <section id="filtered-section" class="gg-section" aria-labelledby="filtered-heading" hidden>
+      <div class="gg-section-head">
+        <div class="gg-head-left">
+          <h2 id="filtered-heading">Matching Games</h2>
+          <span class="gg-see-all" id="filtered-count">0 games</span>
+        </div>
+        <button type="button" class="gg-reset-btn" id="clear-filter-btn">Clear filter</button>
+      </div>
+      <div id="filtered-list" class="gg-deal-list"></div>
+    </section>
+
+    <!-- Most Popular Games (5-column ranked poster row) -->
+    <section id="popular-section" class="gg-section" aria-labelledby="popular-heading">
+      <div class="gg-section-head">
+        <div class="gg-head-left">
+          <h2 id="popular-heading">Most Popular Games</h2>
+          <a class="gg-see-all" href="#lists-section">SEE ALL ▸</a>
+        </div>
+        <div class="gg-arrows" aria-label="Scroll popular games">
+          <button type="button" class="gg-arrow" id="popular-prev" aria-label="Previous popular games">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <button type="button" class="gg-arrow" id="popular-next" aria-label="Next popular games">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="popular-track" class="gg-popular-track" tabindex="0" aria-label="Ranked popular games">
+        <div class="gg-skeleton-poster" aria-hidden="true"></div>
+        <div class="gg-skeleton-poster" aria-hidden="true"></div>
+        <div class="gg-skeleton-poster" aria-hidden="true"></div>
+        <div class="gg-skeleton-poster" aria-hidden="true"></div>
+        <div class="gg-skeleton-poster" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Signature 2-column compact deal list panels -->
+    <section id="lists-section" class="gg-section gg-dual-grid" aria-label="Free games and best deals">
+      <div class="gg-list-col">
+        <div class="gg-section-head">
+          <div class="gg-head-left">
+            <h2>Free Games</h2>
+            <a class="gg-see-all" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener noreferrer">SEE ALL ▸</a>
+          </div>
+        </div>
+        <div id="free-games-list" class="gg-deal-list">
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="gg-list-col">
+        <div class="gg-section-head">
+          <div class="gg-head-left">
+            <h2>Best deals</h2>
+            <a class="gg-see-all" href="https://store.steampowered.com/specials" target="_blank" rel="noopener noreferrer">SEE ALL ▸</a>
+          </div>
+        </div>
+        <div id="best-deals-list" class="gg-deal-list">
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Second 2-column row: Watchlist & Top Sellers -->
+    <section class="gg-section gg-dual-grid" aria-label="Watchlist and top sellers">
+      <div class="gg-list-col">
+        <div class="gg-section-head">
+          <div class="gg-head-left">
+            <h2>My Watchlist</h2>
+            <a class="gg-see-all" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer">STEAM ▸</a>
+          </div>
+        </div>
+        <div id="watchlist-list" class="gg-deal-list">
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="gg-list-col">
+        <div class="gg-section-head">
+          <div class="gg-head-left">
+            <h2>Top Sellers</h2>
+            <a class="gg-see-all" href="https://store.steampowered.com/search/?filter=topsellers" target="_blank" rel="noopener noreferrer">SEE ALL ▸</a>
+          </div>
+        </div>
+        <div id="top-sellers-list" class="gg-deal-list">
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+          <div class="gg-skeleton-row" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <p class="hobby-footnote">
+      Prices refresh automatically every 6 hours from Steam and Epic Games via GitHub Actions.
+      Check the store page before buying — flash sales and regional prices can change anytime.
+      Browse <a href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener noreferrer">Epic Free Games</a> or
+      <a href="https://store.steampowered.com/specials" target="_blank" rel="noopener noreferrer">Steam Specials</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Muhammad Najmi.</p>
+      <a href="index.html">← Back to portfolio</a>
+    </div>
+  </footer>
+</body>
+</html>
