@@ -1,1 +1,1 @@
-// Ready for manual JavaScript step by step
+// Clean starter script

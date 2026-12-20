@@ -10,148 +10,179 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="#home">najmi</a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#projects">Work</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">najmi</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="home">
-      <p>Software Engineering Student · Kajang, Malaysia</p>
-      <h1>Hi, I’m Najmi.</h1>
-      <p>Turning ideas into things that work. I build web and mobile applications, connect the dots, and learn something new with every project.</p>
+  <main class="container">
+    <section id="home" class="hero two-col">
+      <div class="hero-text">
+        <p class="eyebrow">Software Engineering Student · Kelantan, Malaysia</p>
+        <h1>Hi, I’m Najmi.</h1>
+        <p class="lead">Turning ideas into things that work. I build web and mobile applications, connect the dots, and learn something new with every project.</p>
+        <p class="status-pill">Seeking an internship: 11 Jan – 14 May 2027 (18 weeks)</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore my work</a>
+          <a class="btn btn-secondary" href="assets/MuhammadNajmi_Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img class="avatar" src="assets/najmi-portrait.png" alt="Muhammad Najmi wearing a black suit and burgundy tie" width="210" height="210">
+      </div>
+    </section>
 
-      <img src="assets/najmi-portrait.png" alt="Muhammad Najmi wearing a black suit and burgundy tie" width="300">
-      <p>Muhammad Najmi bin Zakaria</p>
+    <section id="projects" class="section">
+      <h2>Projects</h2>
 
-      <p>Seeking an internship: 11 Jan – 14 May 2027 (18 weeks)</p>
-      <p>
-        <a href="#projects">Explore my work</a>
-        <a href="assets/MuhammadNajmi_Resume.pdf" download>Download résumé</a>
+      <div class="grid-2">
+        <article class="card">
+          <p class="meta">Mobile Application · In Development</p>
+          <h3>Bloom &amp; Bunch KL</h3>
+          <p>From a custom bouquet to the doorstep. A floral ordering and delivery app connecting customers, florists, delivery riders, and administrators.</p>
+          <ul class="tags">
+            <li>Flutter</li>
+            <li>Dart</li>
+            <li>Firebase</li>
+            <li>Google Maps</li>
+          </ul>
+          <p class="detail">My final year project, started in 2026. I’m developing bouquet customization, Firestore-based order management, delivery scheduling, and status updates across four user roles.</p>
+        </article>
+
+        <article class="card">
+          <p class="meta">Web Application · 2026</p>
+          <h3>Recipe Book</h3>
+          <p>A recipe book management website that keeps recipes organized, searchable, and easy to come back to.</p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+          </ul>
+          <p class="detail">Built a database-backed recipe library with create, read, update, and delete functions, search, and categories. This project put fundamental web development and relational database concepts into practice.</p>
+        </article>
+
+        <article class="card span-2">
+          <p class="meta">Desktop Application · 2026</p>
+          <h3>DuitDiary</h3>
+          <p>A personal expense tracker for recording income, managing expenses, and keeping everyday transactions in order.</p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>SQLite</li>
+            <li>Tkinter</li>
+          </ul>
+          <p class="detail">Developed a desktop GUI with transaction creation, editing, deletion, and search. SQLite stores records by category and date, with input validation to help prevent invalid entries.</p>
+        </article>
+      </div>
+
+      <p class="section-link">
+        <a href="https://github.com/najmizakaria" target="_blank" rel="noopener noreferrer">More from my GitHub →</a>
       </p>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <p>2026 – Present</p>
+    <section id="about" class="section two-col about-grid">
+      <div>
+        <h2>About</h2>
+        <p class="body-text">I’m Najmi, a Diploma in Software Engineering student at the German-Malaysian Institute. I like figuring out how things work, then building something useful with what I learn.</p>
+        <p class="body-text">My projects take me from Flutter apps to PHP websites and Python desktop tools. Along the way, I work with databases, debug the unexpected, and turn requirements into working features.</p>
+      </div>
 
-      <article>
-        <h3>Bloom &amp; Bunch KL</h3>
-        <p>Mobile Application · In Development</p>
-        <p>From a custom bouquet to the doorstep. A floral ordering and delivery app connecting customers, florists, delivery riders, and administrators.</p>
-        <ul>
-          <li>Flutter</li>
-          <li>Dart</li>
-          <li>Firebase</li>
-          <li>Google Maps</li>
-        </ul>
-        <p>My final year project, started in 2026. I’m developing bouquet customization, Firestore-based order management, delivery scheduling, and status updates across four user roles.</p>
-      </article>
-
-      <article>
-        <h3>Recipe Book</h3>
-        <p>Web Application · 2026</p>
-        <p>A recipe book management website that keeps recipes organized, searchable, and easy to come back to.</p>
-        <ul>
-          <li>HTML</li>
-          <li>PHP</li>
-          <li>MySQL</li>
-        </ul>
-        <p>Built a database-backed recipe library with create, read, update, and delete functions, search, and categories. This project put fundamental web development and relational database concepts into practice.</p>
-      </article>
-
-      <article>
-        <h3>DuitDiary</h3>
-        <p>Desktop Application · 2026</p>
-        <p>A personal expense tracker for recording income, managing expenses, and keeping everyday transactions in order.</p>
-        <ul>
-          <li>Python</li>
-          <li>SQLite</li>
-          <li>Tkinter</li>
-        </ul>
-        <p>Developed a desktop GUI with transaction creation, editing, deletion, and search. SQLite stores records by category and date, with input validation to help prevent invalid entries.</p>
-      </article>
-
-      <p><a href="https://github.com/najmizakaria" target="_blank" rel="noopener noreferrer">More from my GitHub</a></p>
-    </section>
-
-    <section id="about">
-      <h2>About</h2>
-      <p>I’m Najmi, a Diploma in Software Engineering student at the German-Malaysian Institute. I like figuring out how things work, then building something useful with what I learn.</p>
-      <p>My projects take me from Flutter apps to PHP websites and Python desktop tools. Along the way, I work with databases, debug the unexpected, and turn requirements into working features.</p>
-      <ul>
-        <li>Current CGPA: 3.81</li>
-        <li>Expected Graduation: 2027</li>
-        <li>Focus: Web &amp; Mobile</li>
+      <ul class="facts">
+        <li class="fact">
+          <strong>3.81</strong>
+          <span>Current CGPA</span>
+        </li>
+        <li class="fact">
+          <strong>2027</strong>
+          <span>Expected Graduation</span>
+        </li>
+        <li class="fact">
+          <strong>Web &amp; Mobile</strong>
+          <span>Main Focus</span>
+        </li>
       </ul>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="section">
       <h2>Skills</h2>
-      <ul>
-        <li>
+      <ul class="grid-2">
+        <li class="card">
           <h3>Web development</h3>
           <p>Building websites with clear interfaces and database-backed functionality.</p>
-          <p>HTML, CSS, JavaScript, PHP, Laravel</p>
+          <p class="skill-list">HTML · CSS · JavaScript · PHP · Laravel</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Mobile applications</h3>
           <p>Connecting application screens, user roles, and real-time data.</p>
-          <p>Flutter, Dart, Firebase</p>
+          <p class="skill-list">Flutter · Dart · Firebase</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Code &amp; data</h3>
           <p>Applying programming fundamentals, OOP, and structured data storage.</p>
-          <p>Python, Java, C, MySQL, SQLite</p>
+          <p class="skill-list">Python · Java · C · MySQL · SQLite</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Test &amp; collaborate</h3>
           <p>Debugging, understanding requirements, testing software, and keeping work versioned.</p>
-          <p>Git, GitHub, Figma, Software testing, UAT</p>
+          <p class="skill-list">Git · GitHub · Figma · Software testing · UAT</p>
         </li>
       </ul>
     </section>
 
-    <section id="education">
-      <h2>Education &amp; Journey</h2>
-      <article>
-        <h3>German-Malaysian Institute</h3>
-        <p>Diploma in Software Engineering · Jul 2024 – Jul 2027 (Expected) · CGPA 3.81</p>
-      </article>
-      <article>
-        <h3>Academic Excellence Award</h3>
-        <p>German-Malaysian Institute · Semesters 3 &amp; 4 (2025–2026)</p>
-      </article>
-      <article>
-        <h3>Certifications &amp; Training</h3>
-        <p>Cisco CCNA: Introduction to Networks · Cisco IT Essentials · AWS AI and Cloud Skills Day · ASEAN Data Science Explorers — SAP Analytics Cloud</p>
-      </article>
-      <article>
-        <h3>Outside the Code</h3>
-        <p>Community service volunteer at Zoo Negara Malaysia and a GMI Recreation Club hiking participant, 2025.</p>
-      </article>
+    <section id="education" class="section">
+      <h2>Education &amp; Activities</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>German-Malaysian Institute</h3>
+          <p class="meta">Jul 2024 – Jul 2027 (Expected) · CGPA 3.81</p>
+          <p>Diploma in Software Engineering</p>
+        </article>
+        <article class="card">
+          <h3>Academic Excellence Award</h3>
+          <p class="meta">Semesters 3 &amp; 4 · 2025–2026</p>
+          <p>German-Malaysian Institute</p>
+        </article>
+        <article class="card">
+          <h3>Certifications &amp; Training</h3>
+          <p>Cisco CCNA: Introduction to Networks · Cisco IT Essentials · AWS AI and Cloud Skills Day · ASEAN Data Science Explorers — SAP Analytics Cloud</p>
+        </article>
+        <article class="card">
+          <h3>Outside the Code</h3>
+          <p>Community service volunteer at Zoo Negara Malaysia and a GMI Recreation Club hiking participant, 2025.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="section contact-box">
+      <p class="section-label">Get in Touch</p>
       <h2>Contact</h2>
-      <p>Available for an 18-week internship · 11 Jan–14 May 2027</p>
-      <ul>
-        <li><a href="mailto:najmizakaria123@gmail.com">najmizakaria123@gmail.com</a></li>
+      <p class="body-text">Available for an 18-week internship · 11 Jan – 14 May 2027</p>
+      <div class="actions center">
+        <a class="btn btn-primary" href="mailto:najmizakaria123@gmail.com">najmizakaria123@gmail.com</a>
+      </div>
+      <ul class="social-links">
         <li><a href="https://github.com/najmizakaria" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/najmizakaria-my/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="assets/MuhammadNajmi_Resume.pdf" download>Résumé</a></li>
+        <li><a href="assets/MuhammadNajmi_Resume.pdf" download>Resume</a></li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Muhammad Najmi.</p>
-    <a href="#home">Back to top</a>
+  <a class="gmi-float" href="gmi.html" aria-label="Go to GMI page">
+    <img src="assets/gmi-logo.png" alt="German-Malaysian Institute">
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Muhammad Najmi.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
   </footer>
 </body>
 </html>
