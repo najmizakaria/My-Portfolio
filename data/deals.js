@@ -1,5 +1,5 @@
 window.__DEALS_DATA__ = {
-  "updatedAt": "2026-12-22T05:58:02.401Z",
+  "updatedAt": "2026-12-22T13:38:27.645Z",
   "currency": "MYR",
   "region": "MY",
   "freeNow": [
@@ -44,23 +44,6 @@ window.__DEALS_DATA__ = {
   ],
   "steamSpecials": [
     {
-      "id": "steam-1086940",
-      "appId": 1086940,
-      "store": "steam",
-      "source": "specials",
-      "title": "Baldur's Gate 3",
-      "currency": "MYR",
-      "originalPrice": 219,
-      "finalPrice": 142.35,
-      "originalFormatted": "RM219.00",
-      "finalFormatted": "RM142.35",
-      "discountPercent": 35,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
-      "url": "https://store.steampowered.com/app/1086940/"
-    },
-    {
       "id": "steam-1245620",
       "appId": 1245620,
       "store": "steam",
@@ -76,6 +59,23 @@ window.__DEALS_DATA__ = {
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "id": "steam-1086940",
+      "appId": 1086940,
+      "store": "steam",
+      "source": "specials",
+      "title": "Baldur's Gate 3",
+      "currency": "MYR",
+      "originalPrice": 219,
+      "finalPrice": 142.35,
+      "originalFormatted": "RM219.00",
+      "finalFormatted": "RM142.35",
+      "discountPercent": 35,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "id": "steam-1426210",
@@ -129,23 +129,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/413150/"
     },
     {
-      "id": "steam-2406770",
-      "appId": 2406770,
-      "store": "steam",
-      "source": "specials",
-      "title": "Bodycam",
-      "currency": "MYR",
-      "originalPrice": 84,
-      "finalPrice": 63,
-      "originalFormatted": "RM84.00",
-      "finalFormatted": "RM63.00",
-      "discountPercent": 25,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
-      "url": "https://store.steampowered.com/app/2406770/"
-    },
-    {
       "id": "steam-3240220",
       "appId": 3240220,
       "store": "steam",
@@ -161,6 +144,23 @@ window.__DEALS_DATA__ = {
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
       "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "id": "steam-1326470",
+      "appId": 1326470,
+      "store": "steam",
+      "source": "specials",
+      "title": "Sons Of The Forest",
+      "currency": "MYR",
+      "originalPrice": 72,
+      "finalPrice": 19.44,
+      "originalFormatted": "RM72.00",
+      "finalFormatted": "RM19.44",
+      "discountPercent": 73,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
+      "url": "https://store.steampowered.com/app/1326470/"
     },
     {
       "id": "steam-1091500",
@@ -180,30 +180,30 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "id": "steam-1326470",
-      "appId": 1326470,
+      "id": "steam-2406770",
+      "appId": 2406770,
       "store": "steam",
       "source": "specials",
-      "title": "Sons Of The Forest",
+      "title": "Bodycam",
       "currency": "MYR",
-      "originalPrice": 72,
-      "finalPrice": 19.44,
-      "originalFormatted": "RM72.00",
-      "finalFormatted": "RM19.44",
-      "discountPercent": 73,
+      "originalPrice": 84,
+      "finalPrice": 63,
+      "originalFormatted": "RM84.00",
+      "finalFormatted": "RM63.00",
+      "discountPercent": 25,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
-      "url": "https://store.steampowered.com/app/1326470/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "url": "https://store.steampowered.com/app/2406770/"
     }
   ],
   "steamTopSellers": [
     {
-      "id": "steam-1675200",
-      "appId": 1675200,
+      "id": "steam-4165910",
+      "appId": 4165910,
       "store": "steam",
       "source": "top_sellers",
-      "title": "Steam Deck",
+      "title": "Steam Machine",
       "currency": "MYR",
       "originalPrice": null,
       "finalPrice": 0,
@@ -212,42 +212,8 @@ window.__DEALS_DATA__ = {
       "discountPercent": 0,
       "isFree": true,
       "endsAt": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/ce93cfd12a888ecfbb5428b11bcc15e4352a21d0/capsule_616x353.jpg?t=1781214136",
-      "url": "https://store.steampowered.com/app/1675200/"
-    },
-    {
-      "id": "steam-4165890",
-      "appId": 4165890,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Steam Frame",
-      "currency": "MYR",
-      "originalPrice": null,
-      "finalPrice": 0,
-      "originalFormatted": "Free",
-      "finalFormatted": "Free",
-      "discountPercent": 0,
-      "isFree": true,
-      "endsAt": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg?t=1793923703",
-      "url": "https://store.steampowered.com/app/4165890/"
-    },
-    {
-      "id": "steam-1086940",
-      "appId": 1086940,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Baldur's Gate 3",
-      "currency": "MYR",
-      "originalPrice": 219,
-      "finalPrice": 142.35,
-      "originalFormatted": "RM219.00",
-      "finalFormatted": "RM142.35",
-      "discountPercent": 35,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/63912f6b25ab1403d7eed3eb49484c71a8520501/capsule_616x353.jpg?t=1794365408",
+      "url": "https://store.steampowered.com/app/4165910/"
     },
     {
       "id": "steam-1245620",
@@ -267,11 +233,28 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "id": "steam-4165910",
-      "appId": 4165910,
+      "id": "steam-1086940",
+      "appId": 1086940,
       "store": "steam",
       "source": "top_sellers",
-      "title": "Steam Machine",
+      "title": "Baldur's Gate 3",
+      "currency": "MYR",
+      "originalPrice": 219,
+      "finalPrice": 142.35,
+      "originalFormatted": "RM219.00",
+      "finalFormatted": "RM142.35",
+      "discountPercent": 35,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "id": "steam-4165890",
+      "appId": 4165890,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Steam Frame",
       "currency": "MYR",
       "originalPrice": null,
       "finalPrice": 0,
@@ -280,8 +263,8 @@ window.__DEALS_DATA__ = {
       "discountPercent": 0,
       "isFree": true,
       "endsAt": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/63912f6b25ab1403d7eed3eb49484c71a8520501/capsule_616x353.jpg?t=1794365408",
-      "url": "https://store.steampowered.com/app/4165910/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg?t=1793923703",
+      "url": "https://store.steampowered.com/app/4165890/"
     },
     {
       "id": "steam-4435490",
@@ -318,21 +301,38 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/5246700/"
     },
     {
-      "id": "steam-2406770",
-      "appId": 2406770,
+      "id": "steam-413150",
+      "appId": 413150,
       "store": "steam",
       "source": "top_sellers",
-      "title": "Bodycam",
+      "title": "Stardew Valley",
       "currency": "MYR",
-      "originalPrice": 84,
-      "finalPrice": 63,
-      "originalFormatted": "RM84.00",
-      "finalFormatted": "RM63.00",
-      "discountPercent": 25,
+      "originalPrice": 31,
+      "finalPrice": 18.6,
+      "originalFormatted": "RM31.00",
+      "finalFormatted": "RM18.60",
+      "discountPercent": 40,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
-      "url": "https://store.steampowered.com/app/2406770/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
+      "url": "https://store.steampowered.com/app/413150/"
+    },
+    {
+      "id": "steam-1426210",
+      "appId": 1426210,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "It Takes Two",
+      "currency": "MYR",
+      "originalPrice": 139,
+      "finalPrice": 27.8,
+      "originalFormatted": "RM139.00",
+      "finalFormatted": "RM27.80",
+      "discountPercent": 80,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
+      "url": "https://store.steampowered.com/app/1426210/"
     }
   ],
   "steamWatchlist": [
