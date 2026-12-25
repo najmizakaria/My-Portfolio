@@ -1,5 +1,5 @@
 window.__DEALS_DATA__ = {
-  "updatedAt": "2026-12-24T22:25:52.720Z",
+  "updatedAt": "2026-12-25T04:17:42.526Z",
   "currency": "MYR",
   "region": "MY",
   "freeNow": [
@@ -112,23 +112,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/1174180/"
     },
     {
-      "id": "steam-3764200",
-      "appId": 3764200,
-      "store": "steam",
-      "source": "specials",
-      "title": "Resident Evil Requiem",
-      "currency": "MYR",
-      "originalPrice": 239,
-      "finalPrice": 136.23,
-      "originalFormatted": "RM239.00",
-      "finalFormatted": "RM136.23",
-      "discountPercent": 43,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
-      "url": "https://store.steampowered.com/app/3764200/"
-    },
-    {
       "id": "steam-1091500",
       "appId": 1091500,
       "store": "steam",
@@ -146,21 +129,38 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "id": "steam-2483190",
-      "appId": 2483190,
+      "id": "steam-3764200",
+      "appId": 3764200,
       "store": "steam",
       "source": "specials",
-      "title": "Forza Horizon 6",
+      "title": "Resident Evil Requiem",
       "currency": "MYR",
-      "originalPrice": 299,
-      "finalPrice": 224.25,
-      "originalFormatted": "RM299.00",
-      "finalFormatted": "RM224.25",
-      "discountPercent": 25,
+      "originalPrice": 239,
+      "finalPrice": 136.23,
+      "originalFormatted": "RM239.00",
+      "finalFormatted": "RM136.23",
+      "discountPercent": 43,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/0ad3d6fca1aed5dd7bc8a4e133d65a19eabb5668/capsule_616x353_alt_assets_7.jpg?t=1797379308",
-      "url": "https://store.steampowered.com/app/2483190/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
+      "url": "https://store.steampowered.com/app/3764200/"
+    },
+    {
+      "id": "steam-2288340",
+      "appId": 2288340,
+      "store": "steam",
+      "source": "specials",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "currency": "MYR",
+      "originalPrice": 239,
+      "finalPrice": 167.3,
+      "originalFormatted": "RM239.00",
+      "finalFormatted": "RM167.30",
+      "discountPercent": 30,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/3bd993fa9f94ebd60c1b05dd61a4315cde829830/capsule_616x353.jpg?t=1797977575",
+      "url": "https://store.steampowered.com/app/2288340/"
     },
     {
       "id": "steam-3240220",
@@ -180,21 +180,21 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": "steam-3768760",
-      "appId": 3768760,
+      "id": "steam-3321460",
+      "appId": 3321460,
       "store": "steam",
       "source": "specials",
-      "title": "007 First Light",
+      "title": "Crimson Desert Enhanced",
       "currency": "MYR",
-      "originalPrice": 170,
-      "finalPrice": 85,
-      "originalFormatted": "RM170.00",
-      "finalFormatted": "RM85.00",
-      "discountPercent": 50,
+      "originalPrice": 239,
+      "finalPrice": 191.2,
+      "originalFormatted": "RM239.00",
+      "finalFormatted": "RM191.20",
+      "discountPercent": 20,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/93f5c0de8db2d42413f8c1eb4bdb1ccb80f7de65/capsule_616x353.jpg?t=1796919836",
-      "url": "https://store.steampowered.com/app/3768760/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg?t=1798107232",
+      "url": "https://store.steampowered.com/app/3321460/"
     }
   ],
   "steamTopSellers": [
@@ -216,40 +216,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/4165910/"
     },
     {
-      "id": "steam-4435490",
-      "appId": 4435490,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "currency": "MYR",
-      "originalPrice": 339,
-      "finalPrice": 237.3,
-      "originalFormatted": "RM339.00",
-      "finalFormatted": "RM237.30",
-      "discountPercent": 30,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/4a6229112eb83c16b4fad25dd33c9c965e9b3b5e/capsule_616x353_alt_assets_4.jpg?t=1797360964",
-      "url": "https://store.steampowered.com/app/4435490/"
-    },
-    {
-      "id": "steam-4165890",
-      "appId": 4165890,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Steam Frame",
-      "currency": "MYR",
-      "originalPrice": null,
-      "finalPrice": 0,
-      "originalFormatted": "Free",
-      "finalFormatted": "Free",
-      "discountPercent": 0,
-      "isFree": true,
-      "endsAt": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg?t=1793923703",
-      "url": "https://store.steampowered.com/app/4165890/"
-    },
-    {
       "id": "steam-1086940",
       "appId": 1086940,
       "store": "steam",
@@ -265,6 +231,23 @@ window.__DEALS_DATA__ = {
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "id": "steam-4435490",
+      "appId": 4435490,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "currency": "MYR",
+      "originalPrice": 339,
+      "finalPrice": 237.3,
+      "originalFormatted": "RM339.00",
+      "finalFormatted": "RM237.30",
+      "discountPercent": 30,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/4a6229112eb83c16b4fad25dd33c9c965e9b3b5e/capsule_616x353_alt_assets_4.jpg?t=1797360964",
+      "url": "https://store.steampowered.com/app/4435490/"
     },
     {
       "id": "steam-1245620",
@@ -301,6 +284,23 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/2406770/"
     },
     {
+      "id": "steam-4165890",
+      "appId": 4165890,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Steam Frame",
+      "currency": "MYR",
+      "originalPrice": null,
+      "finalPrice": 0,
+      "originalFormatted": "Free",
+      "finalFormatted": "Free",
+      "discountPercent": 0,
+      "isFree": true,
+      "endsAt": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg?t=1793923703",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
       "id": "steam-2272360",
       "appId": 2272360,
       "store": "steam",
@@ -318,21 +318,21 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/2272360/"
     },
     {
-      "id": "steam-4080220",
-      "appId": 4080220,
+      "id": "steam-3764200",
+      "appId": 3764200,
       "store": "steam",
       "source": "top_sellers",
-      "title": "EA SPORTS FC™ 27",
+      "title": "Resident Evil Requiem",
       "currency": "MYR",
-      "originalPrice": 259,
-      "finalPrice": 103.6,
-      "originalFormatted": "RM259.00",
-      "finalFormatted": "RM103.60",
-      "discountPercent": 60,
+      "originalPrice": 239,
+      "finalPrice": 136.23,
+      "originalFormatted": "RM239.00",
+      "finalFormatted": "RM136.23",
+      "discountPercent": 43,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/09db7e2d54b18dfb51c5d75809c354e2f5b750e6/capsule_616x353_alt_assets_1.jpg?t=1797596813",
-      "url": "https://store.steampowered.com/app/4080220/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
+      "url": "https://store.steampowered.com/app/3764200/"
     }
   ],
   "steamWatchlist": [
