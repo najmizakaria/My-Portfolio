@@ -1,5 +1,5 @@
 window.__DEALS_DATA__ = {
-  "updatedAt": "2026-12-27T21:49:07.643Z",
+  "updatedAt": "2026-12-28T04:22:24.358Z",
   "currency": "MYR",
   "region": "MY",
   "freeNow": [
@@ -61,23 +61,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/1086940/"
     },
     {
-      "id": "steam-2406770",
-      "appId": 2406770,
-      "store": "steam",
-      "source": "specials",
-      "title": "Bodycam",
-      "currency": "MYR",
-      "originalPrice": 84,
-      "finalPrice": 63,
-      "originalFormatted": "RM84.00",
-      "finalFormatted": "RM63.00",
-      "discountPercent": 25,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
-      "url": "https://store.steampowered.com/app/2406770/"
-    },
-    {
       "id": "steam-1245620",
       "appId": 1245620,
       "store": "steam",
@@ -110,6 +93,23 @@ window.__DEALS_DATA__ = {
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
       "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "id": "steam-2406770",
+      "appId": 2406770,
+      "store": "steam",
+      "source": "specials",
+      "title": "Bodycam",
+      "currency": "MYR",
+      "originalPrice": 84,
+      "finalPrice": 63,
+      "originalFormatted": "RM84.00",
+      "finalFormatted": "RM63.00",
+      "discountPercent": 25,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "url": "https://store.steampowered.com/app/2406770/"
     },
     {
       "id": "steam-1091500",
@@ -146,23 +146,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": "steam-1326470",
-      "appId": 1326470,
-      "store": "steam",
-      "source": "specials",
-      "title": "Sons Of The Forest",
-      "currency": "MYR",
-      "originalPrice": 72,
-      "finalPrice": 19.44,
-      "originalFormatted": "RM72.00",
-      "finalFormatted": "RM19.44",
-      "discountPercent": 73,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
-      "url": "https://store.steampowered.com/app/1326470/"
-    },
-    {
       "id": "steam-3764200",
       "appId": 3764200,
       "store": "steam",
@@ -180,21 +163,38 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/3764200/"
     },
     {
-      "id": "steam-4530370",
-      "appId": 4530370,
+      "id": "steam-1326470",
+      "appId": 1326470,
       "store": "steam",
       "source": "specials",
-      "title": "Football Manager 27",
+      "title": "Sons Of The Forest",
       "currency": "MYR",
-      "originalPrice": 199,
-      "finalPrice": 159.2,
-      "originalFormatted": "RM199.00",
-      "finalFormatted": "RM159.20",
-      "discountPercent": 20,
+      "originalPrice": 72,
+      "finalPrice": 19.44,
+      "originalFormatted": "RM72.00",
+      "finalFormatted": "RM19.44",
+      "discountPercent": 73,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/d4f7eff50df972fcf8e3a5e366377af405cb1853/capsule_616x353.jpg?t=1796173149",
-      "url": "https://store.steampowered.com/app/4530370/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
+      "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "id": "steam-413150",
+      "appId": 413150,
+      "store": "steam",
+      "source": "specials",
+      "title": "Stardew Valley",
+      "currency": "MYR",
+      "originalPrice": 31,
+      "finalPrice": 18.6,
+      "originalFormatted": "RM31.00",
+      "finalFormatted": "RM18.60",
+      "discountPercent": 40,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
+      "url": "https://store.steampowered.com/app/413150/"
     }
   ],
   "steamTopSellers": [
@@ -216,6 +216,23 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/4165910/"
     },
     {
+      "id": "steam-1086940",
+      "appId": 1086940,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Baldur's Gate 3",
+      "currency": "MYR",
+      "originalPrice": 219,
+      "finalPrice": 142.35,
+      "originalFormatted": "RM219.00",
+      "finalFormatted": "RM142.35",
+      "discountPercent": 35,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
       "id": "steam-4435490",
       "appId": 4435490,
       "store": "steam",
@@ -233,21 +250,21 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "id": "steam-1086940",
-      "appId": 1086940,
+      "id": "steam-1245620",
+      "appId": 1245620,
       "store": "steam",
       "source": "top_sellers",
-      "title": "Baldur's Gate 3",
+      "title": "ELDEN RING",
       "currency": "MYR",
-      "originalPrice": 219,
-      "finalPrice": 142.35,
-      "originalFormatted": "RM219.00",
-      "finalFormatted": "RM142.35",
+      "originalPrice": 199,
+      "finalPrice": 129.35,
+      "originalFormatted": "RM199.00",
+      "finalFormatted": "RM129.35",
       "discountPercent": 35,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
+      "url": "https://store.steampowered.com/app/1245620/"
     },
     {
       "id": "steam-2406770",
@@ -284,40 +301,6 @@ window.__DEALS_DATA__ = {
       "url": "https://store.steampowered.com/app/4165890/"
     },
     {
-      "id": "steam-1245620",
-      "appId": 1245620,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "ELDEN RING",
-      "currency": "MYR",
-      "originalPrice": 199,
-      "finalPrice": 129.35,
-      "originalFormatted": "RM199.00",
-      "finalFormatted": "RM129.35",
-      "discountPercent": 35,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "id": "steam-4080220",
-      "appId": 4080220,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "EA SPORTS FC™ 27",
-      "currency": "MYR",
-      "originalPrice": 259,
-      "finalPrice": 103.6,
-      "originalFormatted": "RM259.00",
-      "finalFormatted": "RM103.60",
-      "discountPercent": 60,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/09db7e2d54b18dfb51c5d75809c354e2f5b750e6/capsule_616x353_alt_assets_1.jpg?t=1797596813",
-      "url": "https://store.steampowered.com/app/4080220/"
-    },
-    {
       "id": "steam-5246700",
       "appId": 5246700,
       "store": "steam",
@@ -333,6 +316,23 @@ window.__DEALS_DATA__ = {
       "endsAt": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/b9250f297021c48f6e31aba010b69d2ac990e30a/capsule_616x353.jpg?t=1797346593",
       "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "id": "steam-1174180",
+      "appId": 1174180,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Red Dead Redemption 2",
+      "currency": "MYR",
+      "originalPrice": 249,
+      "finalPrice": 62.25,
+      "originalFormatted": "RM249.00",
+      "finalFormatted": "RM62.25",
+      "discountPercent": 75,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
+      "url": "https://store.steampowered.com/app/1174180/"
     }
   ],
   "steamWatchlist": [
