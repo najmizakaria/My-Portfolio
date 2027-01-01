@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:23:24.638Z",
+  "updatedAt": "2027-01-01T23:09:59.051Z",
   "currency": "MYR",
   "region": "MY",
   "freeNow": [
@@ -59,40 +59,6 @@
       "url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "id": "steam-1426210",
-      "appId": 1426210,
-      "store": "steam",
-      "source": "specials",
-      "title": "It Takes Two",
-      "currency": "MYR",
-      "originalPrice": 139,
-      "finalPrice": 27.8,
-      "originalFormatted": "RM139.00",
-      "finalFormatted": "RM27.80",
-      "discountPercent": 80,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
-      "url": "https://store.steampowered.com/app/1426210/"
-    },
-    {
-      "id": "steam-3240220",
-      "appId": 3240220,
-      "store": "steam",
-      "source": "specials",
-      "title": "Grand Theft Auto V Enhanced",
-      "currency": "MYR",
-      "originalPrice": 124,
-      "finalPrice": 62,
-      "originalFormatted": "RM124.00",
-      "finalFormatted": "RM62.00",
-      "discountPercent": 50,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "url": "https://store.steampowered.com/app/3240220/"
-    },
-    {
       "id": "steam-1174180",
       "appId": 1174180,
       "store": "steam",
@@ -127,21 +93,21 @@
       "url": "https://store.steampowered.com/app/2406770/"
     },
     {
-      "id": "steam-413150",
-      "appId": 413150,
+      "id": "steam-3764200",
+      "appId": 3764200,
       "store": "steam",
       "source": "specials",
-      "title": "Stardew Valley",
+      "title": "Resident Evil Requiem",
       "currency": "MYR",
-      "originalPrice": 31,
-      "finalPrice": 18.6,
-      "originalFormatted": "RM31.00",
-      "finalFormatted": "RM18.60",
-      "discountPercent": 40,
+      "originalPrice": 239,
+      "finalPrice": 136.23,
+      "originalFormatted": "RM239.00",
+      "finalFormatted": "RM136.23",
+      "discountPercent": 43,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
-      "url": "https://store.steampowered.com/app/413150/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
+      "url": "https://store.steampowered.com/app/3764200/"
     },
     {
       "id": "steam-1091500",
@@ -161,6 +127,23 @@
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "id": "steam-3240220",
+      "appId": 3240220,
+      "store": "steam",
+      "source": "specials",
+      "title": "Grand Theft Auto V Enhanced",
+      "currency": "MYR",
+      "originalPrice": 124,
+      "finalPrice": 62,
+      "originalFormatted": "RM124.00",
+      "finalFormatted": "RM62.00",
+      "discountPercent": 50,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
       "id": "steam-1326470",
       "appId": 1326470,
       "store": "steam",
@@ -176,6 +159,23 @@
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
       "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "id": "steam-5335510",
+      "appId": 5335510,
+      "store": "steam",
+      "source": "specials",
+      "title": "Moon Sweepers",
+      "currency": "MYR",
+      "originalPrice": 23.49,
+      "finalPrice": 18.79,
+      "originalFormatted": "RM23.49",
+      "finalFormatted": "RM18.79",
+      "discountPercent": 20,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/9c11c35d11b6804fdf1c49429cf87f9d14b49041/capsule_616x353.jpg?t=1797545746",
+      "url": "https://store.steampowered.com/app/5335510/"
     }
   ],
   "steamTopSellers": [
@@ -197,6 +197,23 @@
       "url": "https://store.steampowered.com/app/4165890/"
     },
     {
+      "id": "steam-4165910",
+      "appId": 4165910,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Steam Machine",
+      "currency": "MYR",
+      "originalPrice": null,
+      "finalPrice": 0,
+      "originalFormatted": "Free",
+      "finalFormatted": "Free",
+      "discountPercent": 0,
+      "isFree": true,
+      "endsAt": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/63912f6b25ab1403d7eed3eb49484c71a8520501/capsule_616x353.jpg?t=1794365408",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
       "id": "steam-1086940",
       "appId": 1086940,
       "store": "steam",
@@ -212,40 +229,6 @@
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "url": "https://store.steampowered.com/app/1086940/"
-    },
-    {
-      "id": "steam-1245620",
-      "appId": 1245620,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "ELDEN RING",
-      "currency": "MYR",
-      "originalPrice": 199,
-      "finalPrice": 129.35,
-      "originalFormatted": "RM199.00",
-      "finalFormatted": "RM129.35",
-      "discountPercent": 35,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "id": "steam-54029",
-      "appId": 54029,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Prime Status Upgrade",
-      "currency": "MYR",
-      "originalPrice": 61.95,
-      "finalPrice": 61.95,
-      "originalFormatted": "RM61.95",
-      "finalFormatted": "RM61.95",
-      "discountPercent": 0,
-      "isFree": false,
-      "endsAt": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/54029/capsule_616x353.jpg?t=1713988570",
-      "url": "https://store.steampowered.com/app/54029/"
     },
     {
       "id": "steam-4435490",
@@ -265,21 +248,38 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "id": "steam-3240220",
-      "appId": 3240220,
+      "id": "steam-1245620",
+      "appId": 1245620,
       "store": "steam",
       "source": "top_sellers",
-      "title": "Grand Theft Auto V Enhanced",
+      "title": "ELDEN RING",
       "currency": "MYR",
-      "originalPrice": 124,
-      "finalPrice": 62,
-      "originalFormatted": "RM124.00",
-      "finalFormatted": "RM62.00",
-      "discountPercent": 50,
+      "originalPrice": 199,
+      "finalPrice": 129.35,
+      "originalFormatted": "RM199.00",
+      "finalFormatted": "RM129.35",
+      "discountPercent": 35,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "url": "https://store.steampowered.com/app/3240220/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "id": "steam-1675200",
+      "appId": 1675200,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Steam Deck",
+      "currency": "MYR",
+      "originalPrice": null,
+      "finalPrice": 0,
+      "originalFormatted": "Free",
+      "finalFormatted": "Free",
+      "discountPercent": 0,
+      "isFree": true,
+      "endsAt": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/ce93cfd12a888ecfbb5428b11bcc15e4352a21d0/capsule_616x353.jpg?t=1781214136",
+      "url": "https://store.steampowered.com/app/1675200/"
     },
     {
       "id": "steam-4080220",
@@ -297,23 +297,6 @@
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/09db7e2d54b18dfb51c5d75809c354e2f5b750e6/capsule_616x353_alt_assets_2.jpg?t=1797596813",
       "url": "https://store.steampowered.com/app/4080220/"
-    },
-    {
-      "id": "steam-1426210",
-      "appId": 1426210,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "It Takes Two",
-      "currency": "MYR",
-      "originalPrice": 139,
-      "finalPrice": 27.8,
-      "originalFormatted": "RM139.00",
-      "finalFormatted": "RM27.80",
-      "discountPercent": 80,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
-      "url": "https://store.steampowered.com/app/1426210/"
     }
   ],
   "steamWatchlist": [
