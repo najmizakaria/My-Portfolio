@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:09:59.051Z",
+  "updatedAt": "2027-01-02T04:34:25.608Z",
   "currency": "MYR",
   "region": "MY",
   "freeNow": [
@@ -110,6 +110,23 @@
       "url": "https://store.steampowered.com/app/3764200/"
     },
     {
+      "id": "steam-5335510",
+      "appId": 5335510,
+      "store": "steam",
+      "source": "specials",
+      "title": "Moon Sweepers",
+      "currency": "MYR",
+      "originalPrice": 23.49,
+      "finalPrice": 18.79,
+      "originalFormatted": "RM23.49",
+      "finalFormatted": "RM18.79",
+      "discountPercent": 20,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/9c11c35d11b6804fdf1c49429cf87f9d14b49041/capsule_616x353.jpg?t=1797545746",
+      "url": "https://store.steampowered.com/app/5335510/"
+    },
+    {
       "id": "steam-1091500",
       "appId": 1091500,
       "store": "steam",
@@ -144,38 +161,21 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": "steam-1326470",
-      "appId": 1326470,
+      "id": "steam-1426210",
+      "appId": 1426210,
       "store": "steam",
       "source": "specials",
-      "title": "Sons Of The Forest",
+      "title": "It Takes Two",
       "currency": "MYR",
-      "originalPrice": 72,
-      "finalPrice": 19.44,
-      "originalFormatted": "RM72.00",
-      "finalFormatted": "RM19.44",
-      "discountPercent": 73,
+      "originalPrice": 139,
+      "finalPrice": 27.8,
+      "originalFormatted": "RM139.00",
+      "finalFormatted": "RM27.80",
+      "discountPercent": 80,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
-      "url": "https://store.steampowered.com/app/1326470/"
-    },
-    {
-      "id": "steam-5335510",
-      "appId": 5335510,
-      "store": "steam",
-      "source": "specials",
-      "title": "Moon Sweepers",
-      "currency": "MYR",
-      "originalPrice": 23.49,
-      "finalPrice": 18.79,
-      "originalFormatted": "RM23.49",
-      "finalFormatted": "RM18.79",
-      "discountPercent": 20,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/9c11c35d11b6804fdf1c49429cf87f9d14b49041/capsule_616x353.jpg?t=1797545746",
-      "url": "https://store.steampowered.com/app/5335510/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
+      "url": "https://store.steampowered.com/app/1426210/"
     }
   ],
   "steamTopSellers": [
@@ -231,23 +231,6 @@
       "url": "https://store.steampowered.com/app/1086940/"
     },
     {
-      "id": "steam-4435490",
-      "appId": 4435490,
-      "store": "steam",
-      "source": "top_sellers",
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "currency": "MYR",
-      "originalPrice": 339,
-      "finalPrice": 237.3,
-      "originalFormatted": "RM339.00",
-      "finalFormatted": "RM237.30",
-      "discountPercent": 30,
-      "isFree": false,
-      "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/4a6229112eb83c16b4fad25dd33c9c965e9b3b5e/capsule_616x353_alt_assets_4.jpg?t=1797360964",
-      "url": "https://store.steampowered.com/app/4435490/"
-    },
-    {
       "id": "steam-1245620",
       "appId": 1245620,
       "store": "steam",
@@ -263,6 +246,23 @@
       "endsAt": "2027-01-04T18:00:00.000Z",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
       "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "id": "steam-4435490",
+      "appId": 4435490,
+      "store": "steam",
+      "source": "top_sellers",
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "currency": "MYR",
+      "originalPrice": 339,
+      "finalPrice": 237.3,
+      "originalFormatted": "RM339.00",
+      "finalFormatted": "RM237.30",
+      "discountPercent": 30,
+      "isFree": false,
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/4a6229112eb83c16b4fad25dd33c9c965e9b3b5e/capsule_616x353_alt_assets_4.jpg?t=1797360964",
+      "url": "https://store.steampowered.com/app/4435490/"
     },
     {
       "id": "steam-1675200",
@@ -282,21 +282,21 @@
       "url": "https://store.steampowered.com/app/1675200/"
     },
     {
-      "id": "steam-4080220",
-      "appId": 4080220,
+      "id": "steam-2406770",
+      "appId": 2406770,
       "store": "steam",
       "source": "top_sellers",
-      "title": "EA SPORTS FC™ 27",
+      "title": "Bodycam",
       "currency": "MYR",
-      "originalPrice": 259,
-      "finalPrice": 103.6,
-      "originalFormatted": "RM259.00",
-      "finalFormatted": "RM103.60",
-      "discountPercent": 60,
+      "originalPrice": 84,
+      "finalPrice": 63,
+      "originalFormatted": "RM84.00",
+      "finalFormatted": "RM63.00",
+      "discountPercent": 25,
       "isFree": false,
       "endsAt": "2027-01-04T18:00:00.000Z",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/09db7e2d54b18dfb51c5d75809c354e2f5b750e6/capsule_616x353_alt_assets_2.jpg?t=1797596813",
-      "url": "https://store.steampowered.com/app/4080220/"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "url": "https://store.steampowered.com/app/2406770/"
     }
   ],
   "steamWatchlist": [
